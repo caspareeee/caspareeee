@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 
 ### AI-Generated Music Market Analysis
 
-Team project. I contributed market research, data analysis, and YouTube A/B test design.
+A team project exploring promising markets for AI-generated music. I contributed market research, data analysis, and A/B test design.
 
 [Team repository](https://github.com/goldenai-repo/music-market-analysis) &middot; [My work on `branch-runze`](https://github.com/goldenai-repo/music-market-analysis/tree/branch-runze)
 
