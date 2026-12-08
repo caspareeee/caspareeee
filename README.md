@@ -33,4 +33,4 @@ A Monte Carlo study comparing Delta, Gamma, and Vega hedging across four market 
 
 A historical backtest comparing buying after a selloff slows with waiting for a rebound above the 30-day moving average, using SPY data and additional validation on IWM.
 
-[Repository](https://github.com/caspareeee/Trading-Strategy)
+[Repository](https://github.com/caspareeee/Rebound-Confirmation-Strategy)
