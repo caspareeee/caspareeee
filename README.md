@@ -27,4 +27,4 @@ A team project exploring promising markets for AI-generated music. I contributed
 
 A Monte Carlo study comparing Delta, Gamma, and Vega hedging across four market scenarios.
 
-[Repository](https://github.com/caspareeee/Greek-Strategy) &middot; [Report](https://github.com/caspareeee/Greek-Strategy/blob/main/Greek%20Strategy%20for%20Option.pdf)
+[Repository](https://github.com/caspareeee/Greek-Strategy)
